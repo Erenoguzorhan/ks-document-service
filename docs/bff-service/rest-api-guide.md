@@ -72,7 +72,7 @@ axios({
   }
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+<p>The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.</p>
 ---
 
 _Default access route_: _GET_ `/:indexName/list`
@@ -102,7 +102,7 @@ axios({
   }
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ## Route: Count Records
 
@@ -130,7 +130,7 @@ axios({
   }
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ---
 
@@ -153,7 +153,7 @@ axios({
   }
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ## Route: Get Index Schema
 
@@ -175,7 +175,7 @@ axios({
   params: {}
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ## Route: Filters
 
@@ -201,7 +201,7 @@ axios({
   }
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ### POST /:indexName/filters
 _Route Type_: create
@@ -224,7 +224,7 @@ axios({
   params: {}
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ### DELETE /:indexName/filters/:filterId
 _Route Type_: delete
@@ -244,7 +244,7 @@ axios({
   params: {}
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 ## Route: Get One Record
 
@@ -267,10 +267,677 @@ axios({
 
 });
 ```
-## The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a `"status": "OK"` property.
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 ---
 
+  
+
+## Route: Get All Aggregated Records
+
+_Route Definition_: Retrieves a full list of aggregated view data.
+_Route Type_: getlist 
+_Default access route_: _GET_ `/userDashboardView`
+
+**Example**:
+```js
+axios({
+  method: "GET",
+  url: `/userDashboardView`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Single Aggregated Record
+
+_Route Definition_: Retrieves a specific aggregated document by ID.
+_Route Type_: get 
+_Default access route_: _GET_ `/userDashboardView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/userDashboardView/${id}`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
 
 
+  
+
+## Route: Get All Aggregated Records
+
+_Route Definition_: Retrieves a full list of aggregated view data.
+_Route Type_: getlist 
+_Default access route_: _GET_ `/healthHistoryView`
+
+**Example**:
+```js
+axios({
+  method: "GET",
+  url: `/healthHistoryView`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Single Aggregated Record
+
+_Route Definition_: Retrieves a specific aggregated document by ID.
+_Route Type_: get 
+_Default access route_: _GET_ `/healthHistoryView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/healthHistoryView/${id}`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+
+  
+  
+
+## Route: Get All Aggregated Records
+
+_Route Definition_: Retrieves a full list of aggregated view data.
+_Route Type_: getlist 
+_Default access route_: _GET_ `/reminderListView`
+
+**Example**:
+```js
+axios({
+  method: "GET",
+  url: `/reminderListView`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Single Aggregated Record
+
+_Route Definition_: Retrieves a specific aggregated document by ID.
+_Route Type_: get 
+_Default access route_: _GET_ `/reminderListView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/reminderListView/${id}`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+
+  
+  
+
+## Route: Get All Aggregated Records
+
+_Route Definition_: Retrieves a full list of aggregated view data.
+_Route Type_: getlist 
+_Default access route_: _GET_ `/invitationDetailView`
+
+**Example**:
+```js
+axios({
+  method: "GET",
+  url: `/invitationDetailView`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Single Aggregated Record
+
+_Route Definition_: Retrieves a specific aggregated document by ID.
+_Route Type_: get 
+_Default access route_: _GET_ `/invitationDetailView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/invitationDetailView/${id}`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+
+  
+
+## Route: Get All Aggregated Records
+
+_Route Definition_: Retrieves a full list of aggregated view data.
+_Route Type_: getlist 
+_Default access route_: _GET_ `/rateLimitWarningContextView`
+
+**Example**:
+```js
+axios({
+  method: "GET",
+  url: `/rateLimitWarningContextView`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Single Aggregated Record
+
+_Route Definition_: Retrieves a specific aggregated document by ID.
+_Route Type_: get 
+_Default access route_: _GET_ `/rateLimitWarningContextView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/rateLimitWarningContextView/${id}`,
+  data: {},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+
+
+
+  
+  
+  
+
+## Route: List Records
+
+_Route Definition_: Returns a paginated list from the elastic index.
+_Route Type_: list  
+_Default access route_: _POST_ `/weeklySummaryView/list`
+
+### Parameters
+
+| Parameter | Type   | Required | Population      |
+|-----------|--------|----------|-----------------|
+| page      | Number | No       | query.page      |
+| limit     | Number | No       | query.limit     |
+| sortBy    | String | No       | query.sortBy    |
+| sortOrder | String | No       | query.sortOrder |
+| q         | String | No       | query.q         |
+| filters   | Object | Yes      | body            |
+
+```js
+axios({
+  method: "POST",
+  url: `/weeklySummaryView/list`,
+  data: {
+    filters: "Object"
+  },
+  params: {
+    page: "Number",
+    limit: "Number",
+    sortBy: "String",
+    sortOrder: "String",
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+---
+
+_Default access route_: _GET_ `/weeklySummaryView/list`
+
+### Parameters
+
+| Parameter | Type   | Required | Population      |
+|-----------|--------|----------|-----------------|
+| page      | Number | No       | query.page      |
+| limit     | Number | No       | query.limit     |
+| sortBy    | String | No       | query.sortBy    |
+| sortOrder | String | No       | query.sortOrder |
+| q         | String | No       | query.q         |
+
+```js
+axios({
+  method: "GET",
+  url: `/weeklySummaryView/list`,
+  data:{},
+  params: {
+    page: "Number",
+    limit: "Number",
+    sortBy: "String",
+    sortOrder: "String",
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Count Records
+
+_Route Definition_: Counts matching documents in the elastic index.
+_Route Type_: count  
+_Default access route_: _POST_ `/weeklySummaryView/count`
+
+### Parameters
+
+| Parameter | Type   | Required | Population  |
+|-----------|--------|----------|-------------|
+| q         | String | No       | query.q     |
+| filters   | Object | Yes      | body        |
+
+```js
+axios({
+  method: "POST",
+  url: `/weeklySummaryView/count`,
+  data: {
+    filters: "Object"
+  },
+  params: {
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+---
+
+_Default access route_: _GET_ `/weeklySummaryView/count`
+
+### Parameters
+
+| Parameter | Type   | Required | Population  |
+|-----------|--------|----------|-------------|
+| q         | String | No       | query.q     |
+
+```js
+axios({
+  method: "GET",
+  url: `/weeklySummaryView/count`,
+  data:{},
+  params: {
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Index Schema
+
+_Route Definition_: Returns the schema for the elastic index.
+_Route Type_: get 
+_Default access route_: _GET_ `/weeklySummaryView/schema`
+
+```js
+axios({
+  method: "GET",
+  url: `/weeklySummaryView/schema`,
+  data:{},
+  params: {}
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Filters
+
+### GET /weeklySummaryView/filters
+_Route Type_: get
+
+### Parameters
+
+| Parameter | Type   | Required | Population|
+|----------|--------|----------|------------|
+| page     | Number | No       | query.page |
+| limit    | Number | No       | query.limit|
+
+```js
+axios({
+  method: "GET",
+  url: `/weeklySummaryView/filters`,
+  data:{},
+  params: {
+    page: "Number",
+    limit: "Number"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+### POST /weeklySummaryView/filters
+_Route Type_: create
+
+### Parameters
+
+| Parameter   | Type   | Required | Population  |
+|-------------|--------|----------|-------------|
+| filters     | Object | Yes      | body        |
+
+```js
+axios({
+  method: "POST",
+  url: `/weeklySummaryView/filters`,
+  data: {
+    "filters":"Object"
+  },
+  params: {}
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+### DELETE /weeklySummaryView/filters/:filterId
+_Route Type_: delete
+
+### Parameters
+
+| Parameter   | Type   | Required | Population  |
+|-------------|--------|----------|-------------|
+| filterId    | ID     | Yes      | path.param  |
+
+```js
+axios({
+  method: "DELETE",
+  url: `/weeklySummaryView/filters/${filterId}`,
+  data:{},
+  params: {}
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get One Record
+
+_Route Type_: get
+_Default access route_: _GET_ `/weeklySummaryView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/weeklySummaryView/${id}`,
+  data:{},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+---
+
+  
+  
+
+## Route: List Records
+
+_Route Definition_: Returns a paginated list from the elastic index.
+_Route Type_: list  
+_Default access route_: _POST_ `/adminUserListWithStatsView/list`
+
+### Parameters
+
+| Parameter | Type   | Required | Population      |
+|-----------|--------|----------|-----------------|
+| page      | Number | No       | query.page      |
+| limit     | Number | No       | query.limit     |
+| sortBy    | String | No       | query.sortBy    |
+| sortOrder | String | No       | query.sortOrder |
+| q         | String | No       | query.q         |
+| filters   | Object | Yes      | body            |
+
+```js
+axios({
+  method: "POST",
+  url: `/adminUserListWithStatsView/list`,
+  data: {
+    filters: "Object"
+  },
+  params: {
+    page: "Number",
+    limit: "Number",
+    sortBy: "String",
+    sortOrder: "String",
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+---
+
+_Default access route_: _GET_ `/adminUserListWithStatsView/list`
+
+### Parameters
+
+| Parameter | Type   | Required | Population      |
+|-----------|--------|----------|-----------------|
+| page      | Number | No       | query.page      |
+| limit     | Number | No       | query.limit     |
+| sortBy    | String | No       | query.sortBy    |
+| sortOrder | String | No       | query.sortOrder |
+| q         | String | No       | query.q         |
+
+```js
+axios({
+  method: "GET",
+  url: `/adminUserListWithStatsView/list`,
+  data:{},
+  params: {
+    page: "Number",
+    limit: "Number",
+    sortBy: "String",
+    sortOrder: "String",
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Count Records
+
+_Route Definition_: Counts matching documents in the elastic index.
+_Route Type_: count  
+_Default access route_: _POST_ `/adminUserListWithStatsView/count`
+
+### Parameters
+
+| Parameter | Type   | Required | Population  |
+|-----------|--------|----------|-------------|
+| q         | String | No       | query.q     |
+| filters   | Object | Yes      | body        |
+
+```js
+axios({
+  method: "POST",
+  url: `/adminUserListWithStatsView/count`,
+  data: {
+    filters: "Object"
+  },
+  params: {
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+---
+
+_Default access route_: _GET_ `/adminUserListWithStatsView/count`
+
+### Parameters
+
+| Parameter | Type   | Required | Population  |
+|-----------|--------|----------|-------------|
+| q         | String | No       | query.q     |
+
+```js
+axios({
+  method: "GET",
+  url: `/adminUserListWithStatsView/count`,
+  data:{},
+  params: {
+    q: "String"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get Index Schema
+
+_Route Definition_: Returns the schema for the elastic index.
+_Route Type_: get 
+_Default access route_: _GET_ `/adminUserListWithStatsView/schema`
+
+```js
+axios({
+  method: "GET",
+  url: `/adminUserListWithStatsView/schema`,
+  data:{},
+  params: {}
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Filters
+
+### GET /adminUserListWithStatsView/filters
+_Route Type_: get
+
+### Parameters
+
+| Parameter | Type   | Required | Population|
+|----------|--------|----------|------------|
+| page     | Number | No       | query.page |
+| limit    | Number | No       | query.limit|
+
+```js
+axios({
+  method: "GET",
+  url: `/adminUserListWithStatsView/filters`,
+  data:{},
+  params: {
+    page: "Number",
+    limit: "Number"
+  }
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+### POST /adminUserListWithStatsView/filters
+_Route Type_: create
+
+### Parameters
+
+| Parameter   | Type   | Required | Population  |
+|-------------|--------|----------|-------------|
+| filters     | Object | Yes      | body        |
+
+```js
+axios({
+  method: "POST",
+  url: `/adminUserListWithStatsView/filters`,
+  data: {
+    "filters":"Object"
+  },
+  params: {}
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+### DELETE /adminUserListWithStatsView/filters/:filterId
+_Route Type_: delete
+
+### Parameters
+
+| Parameter   | Type   | Required | Population  |
+|-------------|--------|----------|-------------|
+| filterId    | ID     | Yes      | path.param  |
+
+```js
+axios({
+  method: "DELETE",
+  url: `/adminUserListWithStatsView/filters/${filterId}`,
+  data:{},
+  params: {}
+});
+```
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+## Route: Get One Record
+
+_Route Type_: get
+_Default access route_: _GET_ `/adminUserListWithStatsView/:id`
+
+### Parameters
+
+| Parameter | Type   | Required | Population     |
+|-----------|--------|----------|----------------|
+| id        | ID     | Yes      | path.param     |
+
+```js
+axios({
+  method: "GET",
+  url: `/adminUserListWithStatsView/${id}`,
+  data:{},
+  params: {}
+});
+```
+
+The API response is encapsulated within a JSON envelope. Successful operations return an HTTP status code of 200 for get, getlist, update, or delete requests, and 201 for create requests. Each successful response includes a "status": "OK" property.
+
+---
+
+  
+  
 
 

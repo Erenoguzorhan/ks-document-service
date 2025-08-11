@@ -226,9 +226,9 @@ Auth service provides the following resources which are stored in its own databa
 | Name | Type | Required | Default | Definition | 
 | ---- | ---- | -------- | ------- | ---------- |
 | **email** | String |  |  | * A string value to represent the user&#39;s email.* |
-| **password** | String |  |  | * A string value to represent the user&#39;s password as hashed.* |
+| **password** | String |  |  | * A string value to represent the user&#39;s password. It will be stored as hashed.* |
 | **fullname** | String |  |  | *A string value to represent the fullname of the user* |
-| **avatar** | String |  |  | *The avatar icon of the user.* |
+| **avatar** | String |  |  | *The avatar url of the user. A random avatar will be generated if not provided* |
 | **emailVerified** | Boolean |  |  | *A boolean value to represent the email verification status of the user.* |
 ## Crud Routes
 ### Route: registerUser
@@ -298,9 +298,9 @@ The updateUser api has got 3 parameters
 
 | Parameter              | Type                   | Required | Population                   |
 | ---------------------- | ---------------------- | -------- | ---------------------------- |
+| userId  | ID  | true | request.params?.userId |
 | fullname  | String  | false | request.body?.fullname |
 | avatar  | String  | false | request.body?.avatar |
-| userId  | ID  | true | request.params?.userId |
 
   
 
@@ -394,8 +394,8 @@ The updateUserRole api has got 2 parameters
 
 | Parameter              | Type                   | Required | Population                   |
 | ---------------------- | ---------------------- | -------- | ---------------------------- |
-| roleId  | String  | true | request.body?.roleId |
 | userId  | ID  | true | request.params?.userId |
+| roleId  | String  | true | request.body?.roleId |
 
   
 
@@ -459,9 +459,9 @@ The updatePassword api has got 3 parameters
 
 | Parameter              | Type                   | Required | Population                   |
 | ---------------------- | ---------------------- | -------- | ---------------------------- |
+| userId  | ID  | true | request.params?.userId |
 | oldPassword  | String  | true | request.body?.oldPassword |
 | newPassword  | String  | true | request.body?.newPassword |
-| userId  | ID  | true | request.params?.userId |
 
   
 

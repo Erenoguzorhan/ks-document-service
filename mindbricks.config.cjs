@@ -1,6 +1,6 @@
 module.exports = {
-  "title": "Kıyafet Satış E-Ticaret Platformu",
-  "description": "KS is an e-commerce website designed to sell 20 different types of clothing items. The platform allows users to easily purchase products, features shortcuts for the top three best-selling items on the homepage, offers personalized product recommendations, and supports secure credit card payments.",
+  "title": "Personal Health Tracking App",
+  "description": "KS is a backend platform for a personal health tracking application. It allows users to register, log in, manage their profiles (including name, gender, age, height, weight, and timezone), set multiple health goals, log daily measurements and moods, receive reminders, and view weekly health summaries. The system supports user and admin roles, secure authentication, self-service registration, and metric-based tracking.",
   "url": "https://mindbricks.com",
   "logo": "https://mindbricks.com/images/logo-dark.svg",
   "autoSidebar": false,
@@ -8,8 +8,8 @@ module.exports = {
   "header": [],
   "hero": {
     "title": "ks",
-    "subtitle": "Kıyafet Satış E-Ticaret Platformu",
-    "description": "KS is an e-commerce website designed to sell 20 different types of clothing items. The platform allows users to easily purchase products, features shortcuts for the top three best-selling items on the homepage, offers personalized product recommendations, and supports secure credit card payments.",
+    "subtitle": "Personal Health Tracking App",
+    "description": "KS is a backend platform for a personal health tracking application. It allows users to register, log in, manage their profiles (including name, gender, age, height, weight, and timezone), set multiple health goals, log daily measurements and moods, receive reminders, and view weekly health summaries. The system supports user and admin roles, secure authentication, self-service registration, and metric-based tracking.",
     "actions": [
       {
         "label": "Get Started",
@@ -26,7 +26,7 @@ module.exports = {
     ]
   },
   "feature": {
-    "title": "Kıyafet Satış E-Ticaret Platformu",
+    "title": "Personal Health Tracking App",
     "description": "Project Services",
     "responsive": {
       "columns": 1,
@@ -35,46 +35,61 @@ module.exports = {
     },
     "items": [
       {
-        "title": "ProductCatalog Service",
-        "description": "ProductCatalog service documents",
+        "url": "/healthdata-service/service-design",
+        "title": "HealthData Service",
+        "description": "HealthData service documents",
         "icon": "fas fa-tools"
       },
       {
-        "title": "ShoppingCart Service",
-        "description": "ShoppingCart service documents",
+        "url": "/goals-service/service-design",
+        "title": "Goals Service",
+        "description": "Goals service documents",
         "icon": "fas fa-tools"
       },
       {
-        "title": "OrderManagement Service",
-        "description": "OrderManagement service documents",
+        "url": "/reminders-service/service-design",
+        "title": "Reminders Service",
+        "description": "Reminders service documents",
         "icon": "fas fa-tools"
       },
       {
-        "title": "RecommendationEngine Service",
-        "description": "RecommendationEngine service documents",
+        "url": "/weeklysummary-service/service-design",
+        "title": "WeeklySummary Service",
+        "description": "WeeklySummary service documents",
         "icon": "fas fa-tools"
       },
       {
-        "title": "SalesAnalytics Service",
-        "description": "SalesAnalytics service documents",
+        "url": "/localization-service/service-design",
+        "title": "Localization Service",
+        "description": "Localization service documents",
         "icon": "fas fa-tools"
       },
       {
+        "url": "/admin-service/service-design",
+        "title": "Admin Service",
+        "description": "Admin service documents",
+        "icon": "fas fa-tools"
+      },
+      {
+        "url": "/auth-service/service-design",
         "title": "Auth Service",
         "description": "Auth service documents",
         "icon": "fas fa-tools"
       },
       {
+        "url": "/bff-service/service-design",
         "title": "Bff Service",
         "description": "Bff service documents",
         "icon": "fas fa-tools"
       },
       {
+        "url": "/notification-service/service-design",
         "title": "Notification Service",
         "description": "Notification service documents",
         "icon": "fas fa-tools"
       },
       {
+        "url": "/panel-service/service-design",
         "title": "Panel Service",
         "description": "Panel service documents",
         "icon": "fas fa-tools"
@@ -98,107 +113,104 @@ module.exports = {
       ]
     },
     {
-      "title": "ProductCatalog Service",
+      "title": "HealthData Service",
       "items": [
         {
-          "title": "AUTH DESIGN",
-          "url": "/productcatalog-service/auth-design"
-        },
-        {
           "title": "EVENT GUIDE",
-          "url": "/productcatalog-service/event-guide"
+          "url": "/healthdata-service/event-guide"
         },
         {
           "title": "REST API GUIDE",
-          "url": "/productcatalog-service/rest-api-guide"
+          "url": "/healthdata-service/rest-api-guide"
         },
         {
           "title": "SERVICE DESIGN",
-          "url": "/productcatalog-service/service-design"
+          "url": "/healthdata-service/service-design"
         }
       ]
     },
     {
-      "title": "ShoppingCart Service",
+      "title": "Goals Service",
       "items": [
         {
-          "title": "AUTH DESIGN",
-          "url": "/shoppingcart-service/auth-design"
-        },
-        {
           "title": "EVENT GUIDE",
-          "url": "/shoppingcart-service/event-guide"
+          "url": "/goals-service/event-guide"
         },
         {
           "title": "REST API GUIDE",
-          "url": "/shoppingcart-service/rest-api-guide"
+          "url": "/goals-service/rest-api-guide"
         },
         {
           "title": "SERVICE DESIGN",
-          "url": "/shoppingcart-service/service-design"
+          "url": "/goals-service/service-design"
         }
       ]
     },
     {
-      "title": "OrderManagement Service",
+      "title": "Reminders Service",
       "items": [
         {
-          "title": "AUTH DESIGN",
-          "url": "/ordermanagement-service/auth-design"
-        },
-        {
           "title": "EVENT GUIDE",
-          "url": "/ordermanagement-service/event-guide"
+          "url": "/reminders-service/event-guide"
         },
         {
           "title": "REST API GUIDE",
-          "url": "/ordermanagement-service/rest-api-guide"
+          "url": "/reminders-service/rest-api-guide"
         },
         {
           "title": "SERVICE DESIGN",
-          "url": "/ordermanagement-service/service-design"
+          "url": "/reminders-service/service-design"
         }
       ]
     },
     {
-      "title": "RecommendationEngine Service",
+      "title": "WeeklySummary Service",
       "items": [
         {
-          "title": "AUTH DESIGN",
-          "url": "/recommendationengine-service/auth-design"
-        },
-        {
           "title": "EVENT GUIDE",
-          "url": "/recommendationengine-service/event-guide"
+          "url": "/weeklysummary-service/event-guide"
         },
         {
           "title": "REST API GUIDE",
-          "url": "/recommendationengine-service/rest-api-guide"
+          "url": "/weeklysummary-service/rest-api-guide"
         },
         {
           "title": "SERVICE DESIGN",
-          "url": "/recommendationengine-service/service-design"
+          "url": "/weeklysummary-service/service-design"
         }
       ]
     },
     {
-      "title": "SalesAnalytics Service",
+      "title": "Localization Service",
       "items": [
         {
-          "title": "AUTH DESIGN",
-          "url": "/salesanalytics-service/auth-design"
-        },
-        {
           "title": "EVENT GUIDE",
-          "url": "/salesanalytics-service/event-guide"
+          "url": "/localization-service/event-guide"
         },
         {
           "title": "REST API GUIDE",
-          "url": "/salesanalytics-service/rest-api-guide"
+          "url": "/localization-service/rest-api-guide"
         },
         {
           "title": "SERVICE DESIGN",
-          "url": "/salesanalytics-service/service-design"
+          "url": "/localization-service/service-design"
+        }
+      ]
+    },
+    {
+      "title": "Admin Service",
+      "items": [
+        {
+          "title": "EVENT GUIDE",
+          "url": "/admin-service/event-guide"
+        },
+        {
+          "title": "REST API GUIDE",
+          "url": "/admin-service/rest-api-guide"
+        },
+        {
+          "title": "SERVICE DESIGN",
+          "url": "/admin-service/service-design"
         }
       ]
     },
@@ -262,6 +274,7 @@ module.exports = {
       "items": []
     }
   ],
+  "id": "ks",
   "logoLight": "/assets/images/docs-logo-light.svg",
   "logoDark": "/assets/images/docs-logo-dark.svg",
   "favicon": "/assets/favicon.ico",
@@ -321,5 +334,11 @@ module.exports = {
         "icon": "icon-video-gallery"
       }
     ]
+  },
+  "search": {
+    "enabled": true,
+    "engineUrl": "https://meilisearch.mindbricks.com",
+    "adminKey": "23FRY8PP329eA1CMxvIHV6oIPo0WreoY",
+    "searchKey": "70581b180227b6da10474d417fd692e60ee3407ce2d9628b3d726abac3ebd6df"
   }
 };
